@@ -7,5 +7,5 @@
 .App {
   width: 100%;
   display: flex;
-  position: relative; /* вместо overflow:hidden */
+  position: relative
 }

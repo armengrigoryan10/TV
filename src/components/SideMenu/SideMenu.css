@@ -8,7 +8,7 @@
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.3s ease-in-out;
-    z-index: 15; /* между Page1 и меню */
+    z-index: 15;
 }
 
 .sideMenu_overlay.open {
@@ -17,7 +17,7 @@
 }
 
 .parent_sideMenu {
-    position: fixed; /* изменено с relative на fixed */
+    position: fixed;
     top: 0;
     left: 0;
     height: 100vh;
@@ -28,11 +28,11 @@
     align-items: center;
     transition: width 0.4s ease-in-out;
     overflow: visible;
-    z-index: 20; /* поверх Page1 */
+    z-index: 20;
 }
 
 .parent_sideMenu.open {
-    width: 250px; /* развернутое меню поверх Page1 */
+    width: 250px;
 }
 
 .sideMenu {
