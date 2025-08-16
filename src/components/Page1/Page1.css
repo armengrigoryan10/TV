@@ -1,0 +1,118 @@
+.featured {
+    width:calc(100% - 60px);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px;
+    position:absolute;
+    right: 0;
+    z-index: 1;
+}
+
+.parent_featured_overlay {
+    height: 300px;
+    width: 550px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.featured_overlay {
+    height: 250px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.featured_category {
+    color: grey;
+    font-size: 25px;
+}
+
+.featured_overlay > img {
+    width: 100%;
+}
+
+.featured_info {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.featured_desc {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.featured_buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn_play,
+.btn_info {
+    padding: 15px 55px;
+    border: none;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btn_play {
+    background: white;
+    color: black;
+}
+
+.btn_info {
+    background: linear-gradient(to right, #2525ff, #000094);
+    color: white;
+}
+
+.parent-trending_slider {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 180px;
+    position: relative;
+    z-index: 10;
+}
+
+.trending_slider {
+    width: 75%;
+    box-sizing: border-box;
+}
+
+.trending_slider .slick-list {
+    margin: 0;
+}
+
+.trending_slider .slick-slide {
+    padding: 0 5px;
+    box-sizing: border-box;
+}
+
+.trending_slider img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.trending_slider .slick-slide img:hover {
+    transform: scale(1.05);
+}
+
+.featured video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
